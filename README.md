@@ -47,6 +47,14 @@
 
 [贡献者名单](https://github.com/biopython/biopython/blob/f68b896031088a8ad11ae49f5e903d49228fd61f/CONTRIB.rst#L389) · [项目致谢](https://github.com/biopython/biopython/blob/f68b896031088a8ad11ae49f5e903d49228fd61f/NEWS.rst#L31) · [合并后 CI：通过](https://github.com/biopython/biopython/actions/runs/39313448320)
 
+## 竞赛经历
+
+### [2026 IEEE Big Data Cup AI Emulation Challenge](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge)
+
+基于 CarbonGlobe 数据集，结合 LightGBM、GRU 与 Transformer 等模型，预测两种气候情景下第 40 年的森林冠层高度与地上生物量（AGB）。
+
+**Aether 团队 · 二等奖 · 2026 年 12 月**
+
 ## 精选项目
 
 | 项目 | 技术栈 | 项目简介 |

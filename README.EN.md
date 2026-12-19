@@ -47,6 +47,14 @@ Fixed a misleading source-tree warning emitted when importing `Bio`. Removed unr
 
 [Contributor listing](https://github.com/biopython/biopython/blob/f68b896031088a8ad11ae49f5e903d49228fd61f/CONTRIB.rst#L389) · [Acknowledgement in NEWS](https://github.com/biopython/biopython/blob/f68b896031088a8ad11ae49f5e903d49228fd61f/NEWS.rst#L31) · [CI after merge: passed](https://github.com/biopython/biopython/actions/runs/39313448320)
 
+## Competitions
+
+### [2026 IEEE Big Data Cup AI Emulation Challenge](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge)
+
+Combined predictions from LightGBM, GRU, and Transformer models trained on the CarbonGlobe dataset to estimate forest canopy height and aboveground biomass (AGB) after 40 years under two climate scenarios.
+
+**Team Aether · Second Prize · December 2026**
+
 ## Featured Projects
 
 | Project | Technical Stack | Description |
