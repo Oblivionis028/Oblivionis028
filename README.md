@@ -35,7 +35,7 @@
 
 </div>
 </p>
-主要关注深度学习与生物信息学在生命科学研究中的应用，围绕生物学数据的处理、分析与建模，开展相关计算工具与分析流程的开发。具体方向包括基于目标检测与多目标跟踪的动物行为定量分析，以及序列数据处理、基因组共线性分析与 Ka/Ks 估算。重视数据质量控制、模型训练与评估及分析结果的验证，注重计算流程的可复现性与代码的可维护性。
+主要关注深度学习与生物信息学在生命科学研究中的应用。结合林分初始状态与环境时间序列预测不同气候情景下的森林生长，利用目标检测与多目标跟踪定量分析实验视频中的动物行为。同时开发用于序列处理、基因组共线性分析与 Ka/Ks 估算的工具和流程。注重数据质量控制、模型评估与结果验证，重视计算流程的可复现性与代码的可维护性。
 
 ## 开源贡献
 
@@ -59,6 +59,7 @@
 
 | 项目 | 技术栈 | 项目简介 |
 | --- | --- | --- |
+| [CarbonGlobe 2026 森林生长预测](https://github.com/Oblivionis028/CarbonGlobe2026) | Python + PyTorch + LightGBM + GRU + Transformer | 基于 CarbonGlobe 模拟数据的森林生长预测项目，涵盖环境时间序列建模、多模型融合与林龄插值，提供实验记录和复现最终预测结果的脚本。 |
 | [基于YOLO视觉模型的鱼类跟踪项目](https://github.com/Oblivionis028/ocellaris-fish-tracking-yolo-bytetrack) | Python + YOLO26L + Ultralytics + SU-T | 面向实验视频的鱼类目标检测与多目标跟踪计算机视觉项目，涵盖数据集构建、CVAT标注、YOLO模型训练与验证、跟踪结果分析等模块。 |
 | [共线性与Ka/Ks分析流程](https://github.com/Oblivionis028/bioinfo-collinearity-kaks-pipeline) | Python + Bash + DIAMOND + MCScanX + TBtools + gffread | $\color{#ffd700}{\small\text{【正在开发新功能 ! 】}}$适用于种内、种间共线性分析与Ka/Ks估算的生物信息学工作流模板，涵盖MCScanX输入文件制备、蛋白质全对全比对、目标基因共线性区块筛选、CDS序列提取及Ka/Ks结果解析。 |
 

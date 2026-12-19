@@ -35,7 +35,7 @@
 
 </div>
 </p>
-My interests center on the application of deep learning and bioinformatics to life science research. I develop computational tools and analysis workflows for processing, analyzing, and modeling biological data.Specific interests include quantitative analysis of animal behavior using object detection and multi-object tracking, as well as sequence data processing, genomic collinearity analysis, and Ka/Ks estimation. I emphasize data quality control, model training and evaluation, and validation of analytical results, with attention to reproducible workflows and maintainable code.
+I apply deep learning and bioinformatics to research in the life sciences. I use initial forest conditions and environmental time series to predict forest growth under different climate scenarios. I also use object detection and multi-object tracking to quantify animal behavior in experimental videos. My bioinformatics work focuses on developing tools and workflows for sequence processing, genomic collinearity analysis, and Ka/Ks estimation. I emphasize data quality control, model evaluation, and validation of results, with a focus on reproducible workflows and maintainable code.
 
 ## Open Source Contributions
 
@@ -59,6 +59,7 @@ Combined predictions from LightGBM, GRU, and Transformer models trained on the C
 
 | Project | Technical Stack | Description |
 | --- | --- | --- |
+| [CarbonGlobe 2026 Forest Growth Prediction](https://github.com/Oblivionis028/CarbonGlobe2026) | Python + PyTorch + LightGBM + GRU + Transformer | A forest growth prediction project based on CarbonGlobe simulations. It combines environmental time series modeling, model ensembling, and interpolation across stand ages. The repository includes experiment records and a script to reproduce the final predictions. |
 | [YOLO-Based Fish Tracking Project](https://github.com/Oblivionis028/ocellaris-fish-tracking-yolo-bytetrack) | Python + YOLO26L + Ultralytics + SU-T | A computer vision project focused on fish detection and multi-object tracking in experimental videos. It encompasses dataset construction, CVAT annotation, YOLO model training and validation, and tracking-result analysis. |
 | [Collinearity and Ka/Ks Analysis Pipeline](https://github.com/Oblivionis028/bioinfo-collinearity-kaks-pipeline) | Python + Bash + DIAMOND + MCScanX + TBtools + gffread | $\color{#ffd700}{\small\text{[New Features under Development!]}}$ A bioinformatics workflow template for intra- and interspecific collinearity analysis and Ka/Ks estimation. It encompasses MCScanX input preparation, all-versus-all protein alignment, target-gene collinear block filtering, CDS sequence extraction, and Ka/Ks result interpretation. |
 
